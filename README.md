@@ -5,10 +5,10 @@
 <p align="center">Zican Qiao<sup>1</sup>, Jiafa Ruan<sup>1,2,3</sup>, Fanglei Xue<sup>4</sup>, Ruijie Quan<sup>1,2,3</sup>, Yi Yang<sup>1,2,3✉</sup></p>
 
 <p align="center">
-<sup>1</sup> College of Artificial Intelligence, Zhejiang University, Hangzhou 310058, China<br>
-<sup>2</sup> Institute of Fundamental and Transdisciplinary Research, Zhejiang University, Hangzhou 310058, China<br>
-<sup>3</sup> State Key Laboratory of Brain-Machine Intelligence, Zhejiang University, Hangzhou 310058, China<br>
-<sup>4</sup> University of Washington, Seattle, WA 98195, USA<br>
+<sup>1</sup> College of Artificial Intelligence, Zhejiang University, Hangzhou, China<br>
+<sup>2</sup> Institute of Fundamental and Transdisciplinary Research, Zhejiang University, Hangzhou, China<br>
+<sup>3</sup> State Key Laboratory of Brain-Machine Intelligence, Zhejiang University, Hangzhou, China<br>
+<sup>4</sup> University of Washington, Seattle, WA, USA<br>
 ✉ Corresponding author
 </p>
 
@@ -34,41 +34,28 @@
 
 ## Overview
 
-What does a scientific agent learn from a failed experiment, a rejected proof, or a simulation that disagrees with measurements? **Scientific recursive self-improvement (Scientific RSI)** occurs when agents use scientific feedback to acquire or revise research capabilities they retain and use in later investigations.
+This repository provides the curated literature index, benchmark summary, and figures accompanying *Scientific RSI: A Survey of Recursive Self-Improvement in AI-Driven Scientific Research*.
 
-![Scientific RSI overview showing how feedback changes reusable capabilities and how those changes are evaluated](assets/fig2_conceptual_overview.png)
+We define **Scientific RSI** operationally as systems in which scientific agents use domain feedback to acquire or revise identifiable research capabilities ($A_t$) that are retained and reused in subsequent investigations, separating retained capability updates from transient research-state updates ($S_t$) and meta-level revisions to the improvement mechanism ($U_t$). Guided by four inclusion criteria (**G1** scientific grounding, **G2** feedback-driven acquisition or revision, **G3** identifiable capability change, and **G4** retention and subsequent use), the survey organizes the field across computational, physical, and dry–wet coupled feedback environments and five component families (research memory, scientific skills, scientific tools, agent harness, and models, algorithms, and criteria).
 
-### Core Operational Framework
-
-Consider a failed measurement. Changing the next sample updates the **research state** $S_t$. Revising a calibration skill and reusing it in a later run changes the agent’s **research capabilities** $A_t$. Changing the rule that selects or validates future skill revisions modifies the **improvement mechanism** $U_t$.
-
-The survey applies four criteria to each proposed update.
-
-1. **G1 · Scientific grounding.** The agent has a specified role in a concrete investigation or in developing a scientific method or instrument.
-2. **G2 · Feedback-driven acquisition or revision.** The agent participates in using scientific feedback to form, revise, select, or accept a capability. Human oversight is compatible with this criterion.
-3. **G3 · Identifiable capability change.** A component of $A_t$ or $U_t$ changes. A new candidate or an updated posterior alone is insufficient.
-4. **G4 · Retention and subsequent use.** The agent uses the retained change in a later action or round. This can occur within the same investigation or during instrument qualification.
-
-Evaluation separates **agent improvement** (gain, retention, transfer), **scientific value** (validity, novelty, utility), and **cost and reliability** (resources, safety, robustness). To test the coupling interface, the survey proposes $G_{link} = J_{11}^{(c)} - J_{11}^{(i)}$. Both conditions receive computational and physical feedback under matched budgets. The first enables the specified link and the second disables it while preserving independent updates.
+![Scientific RSI Conceptual Overview and Survey Roadmap](assets/fig2_conceptual_overview.png)
 
 <details>
-<summary>Explore the capability milestones and literature landscape</summary>
+<summary>Additional survey figures: four capability milestones (Fig. 1) and literature landscape (Fig. 3)</summary>
 
-![Four capability milestones from tool use to a prospective self-evolving AI laboratory](assets/fig1_milestones.png)
+![Four Capability Milestones toward Scientific RSI](assets/fig1_milestones.png)
 
-The milestones describe capabilities that can coexist. The final laboratory is a research prospect.
+![Literature Landscape of Scientific RSI](assets/fig3_landscape.png)
 
-![Literature landscape of computational, physical and dry–wet coupled Scientific RSI](assets/fig3_landscape.png)
-
-Bracketed numbers refer to the survey bibliography. The landscape shows selected examples. The searchable index below reproduces Table 2.
+*Bracketed numbers in Fig. 3 correspond to the survey bibliography; the full 90-study coded index (Table 2) is listed below.*
 
 </details>
 
 ## Taxonomy and Statistics
 
-[Download the 90 studies](data/scientific_rsi_90_studies.csv) · [Download the 22 benchmarks](data/scientific_rsi_benchmarks.csv)
+Machine-readable tables: [`scientific_rsi_90_studies.csv`](data/scientific_rsi_90_studies.csv) · [`scientific_rsi_benchmarks.csv`](data/scientific_rsi_benchmarks.csv)
 
-The environment is determined by the feedback that drives a retained update. A physical assay can validate a computational result without changing the agent’s capabilities.
+Studies in Table 2 are grouped by the feedback environment that drives each retained capability update. Across the 90 coded studies, **20 (22.2%)** update two or more component families; **29 (32.2%)** are published or accepted (including one non-archival workshop paper) and **61 (67.8%)** are preprints.
 
 | Feedback environment | Studies | Share |
 | --- | :---: | :---: |
@@ -84,11 +71,9 @@ The environment is determined by the feedback that drives a retained update. A p
 | Harness | 17 | 18.9% |
 | Tools | 15 | 16.7% |
 
-Targets overlap. **20 studies (22.2%)** update at least two components. The survey records **29 published or accepted studies (32.2%)**, including one non-archival workshop acceptance, and **61 preprints (67.8%)**. These shares describe the coded sample.
-
 ## Coded Literature Index (90 Studies)
 
-Select a study to open its paper. A ✓ marks a coded update target and a – marks an unassigned target. The CSV includes full titles and bibliography keys.
+Coded from Table 2 of the survey (`✓`: updated target supported by study evidence; `–`: not coded). Full titles and BibTeX keys are provided in [`data/scientific_rsi_90_studies.csv`](data/scientific_rsi_90_studies.csv).
 
 ### 1. Computationally Grounded Scientific RSI (63 Studies)
 
@@ -197,7 +182,7 @@ Select a study to open its paper. A ✓ marks a coded update target and a – ma
 
 ## Dry–Wet Coupling Spectrum
 
-Table 5 distinguishes four levels of evidence. Tier 4 requires both environments to shape one retained capability (**joint updating**) or a change in one environment to alter a subsequent capability update in the other (**dependency propagation**). TwinBridge appears twice because its two stages illustrate different mechanisms.
+Summary of Table 5, distinguishing four evidence tiers from dry–wet state exchange (Tier 1) to documented coupled capability updates (Tier 4: **joint updating** and **dependency propagation**). TwinBridge appears under both Tier-4 mechanisms across its two stages.
 
 ### Tier 1: Dry–wet state exchange (S<sub>t</sub> only)
 
@@ -231,11 +216,9 @@ Table 5 distinguishes four levels of evidence. Tier 4 requires both environments
 
 ## Benchmarks and Evaluation Suites
 
-A ✓ indicates a reported evaluation property in Table 6. A – means the compared protocol does not document it. Neither mark establishes a gain or its cause.
+Summary of the 22 representative benchmarks and evaluation studies from Table 6 (`✓`: property documented in the compared protocol; `–`: not documented).
 
-- **Task** covers scientific tasks or execution. **Ver.** compares versions, **Ret.** retests prior capabilities, and **Trans.** tests independent tasks, sources, or conditions.
-- **Sci.** assesses scientific validity, originality, or utility. **Meta** tests the improvement mechanism.
-- **P** indicates physical evaluation. **P/C** also includes evidence about a coupled update relationship.
+- **Task**: scientific task execution · **Ver.**: cross-version comparison · **Ret.**: retention replay · **Trans.**: independent transfer · **Sci.**: scientific validity, originality, or utility · **Meta**: improver or update-rule evaluation · **P / C**: physical (`P`) or dry–wet coupled (`C`) evaluation.
 
 ### Task Performance and Execution
 
@@ -292,12 +275,9 @@ A ✓ indicates a reported evaluation property in Table 6. A – means the compa
 
 ## Contributing & License
 
-For a correction, open an issue or pull request with the study name, bibliography key, affected field, and a passage from the original paper. For a new study, identify the feedback, the capability that changed, and its subsequent use.
+Additions and corrections are welcome via GitHub Issues or Pull Requests.
 
-To work from a fork, replace `<YOUR_GITHUB_ID>` with your account name.
+- **New studies:** please include the paper link (DOI or arXiv), venue/year, driving feedback environment, updated capability target(s), and brief evidence of retained reuse (G1–G4).
+- **Corrections:** please specify the study name, affected field, and supporting passage from the source paper.
 
-```sh
-git clone https://github.com/joyeee13/Awesome-Scientific-RSI.git
-```
-
-This repository is distributed under the [MIT License](LICENSE). The linked papers retain their respective copyrights.
+This repository is released under the [MIT License](LICENSE). All linked papers remain under their respective copyrights.
