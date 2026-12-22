@@ -297,7 +297,7 @@ For a correction, open an issue or pull request with the study name, bibliograph
 To work from a fork, replace `<YOUR_GITHUB_ID>` with your account name.
 
 ```sh
-git clone https://github.com/<YOUR_GITHUB_ID>/Awesome-Scientific-RSI.git
+git clone https://github.com/joyeee13/Awesome-Scientific-RSI.git
 ```
 
 This repository is distributed under the [MIT License](LICENSE). The linked papers retain their respective copyrights.
