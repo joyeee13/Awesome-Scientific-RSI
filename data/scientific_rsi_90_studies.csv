@@ -16,7 +16,7 @@
 15,Computational,DuoDiscover,r82,DuoDiscover: Scaling Autonomous Discovery Beyond the Evaluation Bottleneck,arXiv 2026,2026,Scientific software,–,–,–,–,✓,https://arxiv.org/abs/2610.17184
 16,Computational,EarthLink,r36,A Self-Evolving AI Agent System for Climate Science,arXiv 2025,2025,Climate science,✓,–,✓,–,–,https://arxiv.org/abs/2507.17311
 17,Computational,El Agente Forjador,r38,El Agente Forjador: task-driven agent generation for quantum simulation,arXiv 2026,2026,Quantum simulation,–,–,✓,–,–,https://arxiv.org/abs/2604.14609
-18,Computational,El Agente Gráfico,r42,El Agente Gráfico: structured execution graphs for scientific agents,arXiv 2026,2026,Materials characterization,–,–,–,✓,–,https://arxiv.org/abs/2602.17902
+18,Computational,El Agente Gráfico,r42,El Agente Gráfico: A Semantic Execution Runtime for Scientific Agents,Chem. Sci. 2026,2026,Materials characterization,–,–,–,✓,–,https://doi.org/10.1039/D6SC06851K
 19,Computational,EnzymeRSI,r95,EnzymeRSI: A dual-loop recursive self-improvement system for enzyme design,arXiv 2026,2026,Enzyme design,–,–,–,✓,✓,https://arxiv.org/abs/2611.06321
 20,Computational,EvoAbstract / Fermat,sri-0760,Learning Interestingness in Automated Mathematical Theory Formation,NeurIPS 2025,2025,Formal mathematics,–,–,–,–,✓,https://doi.org/10.52202/085713-1298
 21,Computational,EvoScientist,r70,EvoScientist: Towards Multi-Agent Evolving AI Scientists for End-to-End Scientific Discovery,arXiv 2026,2026,ML research,✓,–,–,–,–,https://arxiv.org/abs/2603.08127
@@ -32,11 +32,11 @@
 31,Computational,MolClaw,sri-0708,"MolClaw: An Autonomous Agent with Hierarchical Skills for Drug Molecule Evaluation, Screening, and Optimization",arXiv 2026,2026,Computational chemistry,–,–,✓,–,–,https://arxiv.org/abs/2604.21937
 32,Computational,MoLRSI,sri-0394,MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery,arXiv 2026,2026,Computational molecular science,✓,–,–,–,–,https://arxiv.org/abs/2610.39714
 33,Computational,Online Surrogate Repair,r22,Online Surrogate Repair: Decoupling High-Fidelity Feedback from Search Length in Closed-Loop Discovery,arXiv 2026,2026,Computational discovery,–,–,–,–,✓,https://arxiv.org/abs/2609.07655
-34,Computational,OPERA,r37,OPERA: Operator-residual feedback for reliable autonomous optical experiments with language-model agents,arXiv 2026,2026,Optical experiments,–,–,✓,–,–,https://arxiv.org/abs/2608.05990
+34,Computational,OPERA,r37,Physical Residual Diagnostics for Reliable Agent-Driven Optical Experiments,arXiv 2026,2026,Optical experiments,–,–,✓,–,–,https://arxiv.org/abs/2608.05990
 35,Computational,Organon,r72,Organon : From Evolutionary Search to Recursive Self-Improving Agents for Scientific Discovery,arXiv 2026,2026,Algorithms and systems,–,–,✓,✓,✓,https://arxiv.org/abs/2610.33046
 36,Computational,OriGene,sri-0059,OriGene: A Self-Evolving Virtual Disease Biologist Automating Therapeutic Target Discovery,bioRxiv 2025,2025,Biomedicine,–,✓,–,–,–,https://doi.org/10.1101/2025.06.03.657658
 37,Computational,PDE-Controller,sri-1025,PDE-Controller: LLMs for Autoformalization and Reasoning of PDEs,ICML 2025,2025,PDE control,–,–,–,–,✓,https://arxiv.org/abs/2502.00963
-38,Computational,PegasusAI Studio,r39,PegasusAI Studio: Legible Cyberinfrastructure and Accountable AI Agents for Scientific Workflows,arXiv 2026,2026,Astronomical imaging,–,–,✓,–,–,https://arxiv.org/abs/2611.13309
+38,Computational,PegasusAI Studio,r39,PegasusAI Studio: Legible Cyberinfrastructure for AI-Assisted Scientific Workflows,arXiv 2026,2026,Astronomical imaging,–,–,✓,–,–,https://arxiv.org/abs/2611.13309
 39,Computational,Physics-Constrained Accelerator RL,sri-1263,Explainable physics-based constraints on reinforcement learning for accelerator optimization,MLST 2026,2026,Accelerator physics,–,–,–,–,✓,https://doi.org/10.1088/2632-2153/ae2fa8
 40,Computational,Pipette (VLA training),sri-1182,"An Embodied Simulation Platform, Benchmark, and Data-Efficient Augmentation Framework for Wet-Lab Robotics (Pipette)",arXiv 2026,2026,Laboratory simulation,–,–,–,–,✓,https://arxiv.org/abs/2606.12936
 41,Computational,PRAXIS,sri-0410,PRAXIS: Case-distilled and code-verified AI agents for biological research,arXiv 2026,2026,Bioinformatics,✓,✓,–,–,–,https://arxiv.org/abs/2605.23169

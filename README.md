@@ -56,7 +56,7 @@ We define **Scientific RSI** operationally as systems in which scientific agents
 
 Machine-readable tables: [`scientific_rsi_90_studies.csv`](data/scientific_rsi_90_studies.csv) · [`scientific_rsi_benchmarks.csv`](data/scientific_rsi_benchmarks.csv)
 
-Studies in Table 2 are grouped by the feedback environment that drives each retained capability update. Across the 90 coded studies, **20 (22.2%)** update two or more component families; **29 (32.2%)** are published or accepted (including one non-archival workshop paper) and **61 (67.8%)** are preprints.
+Studies in Table 2 are grouped by the feedback environment that drives each retained capability update. Across the 90 coded studies, **20 (22.2%)** update two or more component families; **30 (33.3%)** are published or accepted (including one non-archival workshop paper) and **60 (66.7%)** are preprints.
 
 | Feedback environment | Studies | Share |
 | --- | :---: | :---: |
@@ -97,7 +97,7 @@ Coded from Table 2 of the survey (`✓`: updated target supported by study evide
 | [DuoDiscover](https://arxiv.org/abs/2610.17184) | arXiv 2026 | Scientific software | – | – | – | – | ✓ |
 | [EarthLink](https://arxiv.org/abs/2507.17311) | arXiv 2025 | Climate science | ✓ | – | ✓ | – | – |
 | [El Agente Forjador](https://arxiv.org/abs/2604.14609) | arXiv 2026 | Quantum simulation | – | – | ✓ | – | – |
-| [El Agente Gráfico](https://arxiv.org/abs/2602.17902) | arXiv 2026 | Materials characterization | – | – | – | ✓ | – |
+| [El Agente Gráfico](https://doi.org/10.1039/D6SC06851K) | Chem. Sci. 2026 | Materials characterization | – | – | – | ✓ | – |
 | [EnzymeRSI](https://arxiv.org/abs/2611.06321) | arXiv 2026 | Enzyme design | – | – | – | ✓ | ✓ |
 | [EvoAbstract / Fermat](https://doi.org/10.52202/085713-1298) | NeurIPS 2025 | Formal mathematics | – | – | – | – | ✓ |
 | [EvoScientist](https://arxiv.org/abs/2603.08127) | arXiv 2026 | ML research | ✓ | – | – | – | – |
