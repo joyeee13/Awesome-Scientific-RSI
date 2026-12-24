@@ -8,7 +8,7 @@
 <sup>1</sup> College of Artificial Intelligence, Zhejiang University, Hangzhou, China<br>
 <sup>2</sup> Institute of Fundamental and Transdisciplinary Research, Zhejiang University, Hangzhou, China<br>
 <sup>3</sup> State Key Laboratory of Brain-Machine Intelligence, Zhejiang University, Hangzhou, China<br>
-<sup>4</sup> University of Washington, Seattle, WA, USA<br>
+<sup>4</sup> University of Technology Sydney, Sydney, NSW, Australia<br>
 ✉ Corresponding author
 </p>
 
