@@ -2,13 +2,14 @@
 
 <p align="center"><strong>Scientific RSI: A Survey of Recursive Self-Improvement in AI-Driven Scientific Research</strong></p>
 
-<p align="center">Zican Qiao<sup>1</sup>, Jiafa Ruan<sup>1,2,3</sup>, Fanglei Xue<sup>4</sup>, Ruijie Quan<sup>1,2,3</sup>, Yi Yang<sup>1,2,3✉</sup></p>
+<p align="center">Zican Qiao<sup>1</sup>, Jiafa Ruan<sup>1,2,3</sup>, Fanglei Xue<sup>4</sup>, Zhiliang Wu<sup>5</sup>, Ruijie Quan<sup>1,2,3</sup>, Yi Yang<sup>1,2,3✉</sup></p>
 
 <p align="center">
 <sup>1</sup> College of Artificial Intelligence, Zhejiang University, Hangzhou, China<br>
 <sup>2</sup> Institute of Fundamental and Transdisciplinary Research, Zhejiang University, Hangzhou, China<br>
 <sup>3</sup> State Key Laboratory of Brain-Machine Intelligence, Zhejiang University, Hangzhou, China<br>
 <sup>4</sup> University of Technology Sydney, Sydney, NSW, Australia<br>
+<sup>5</sup> College of Computer Science and Technology, Zhejiang University, Hangzhou, China<br>
 ✉ Corresponding author
 </p>
 
@@ -267,7 +268,7 @@ Summary of the 22 representative benchmarks and evaluation studies from Table 6 
 ```bibtex
 @article{qiao2026scientificrsi,
   title  = {{Scientific RSI: A Survey of Recursive Self-Improvement in AI-Driven Scientific Research}},
-  author = {Qiao, Zican and Ruan, Jiafa and Xue, Fanglei and Quan, Ruijie and Yang, Yi},
+  author = {Qiao, Zican and Ruan, Jiafa and Xue, Fanglei and Wu, Zhiliang and Quan, Ruijie and Yang, Yi},
   year   = {2026},
   note   = {Manuscript, preprint DOI pending}
 }
