@@ -37,20 +37,20 @@ Preprint and OpenReview links will appear here when available.
 
 ## Overview
 
-A scientific agent can retry a failed experiment without changing how it handles the next one. **Scientific RSI** is a paradigm in which agents use scientific feedback to acquire or revise a research capability or its update operator, retain the change, and reuse it in later research.
+A scientific agent can retry a failed experiment without changing how it handles the next one. **Scientific RSI** is a paradigm in which agents use scientific feedback to acquire or revise a research capability or its update operator, retain the change, and reuse it in subsequent research.
 
-The survey covers **221 references**. The [study index](#coded-literature-index-90-studies) records what changed in 90 studies. The [coupling spectrum](#drywet-coupling-spectrum) traces how computational and physical feedback interact. The [benchmark comparison](#benchmarks-and-evaluation-suites) shows which claims each evaluation can test.
-
-![Scientific RSI Conceptual Overview and Survey Roadmap](assets/fig2_conceptual_overview.png)
-
-<details>
-<summary>Fig. 1 · Four capability milestones and Fig. 3 · Literature landscape</summary>
+Our survey synthesizes **221 references**, organized here into a [90-study coded index](#coded-literature-index-90-studies), a four-tier [dry–wet coupling spectrum](#drywet-coupling-spectrum), and a comparison of [22 benchmarks and evaluation protocols](#benchmarks-and-evaluation-suites).
 
 ![Four Capability Milestones toward Scientific RSI](assets/fig1_milestones.png)
 
+<details>
+<summary>Fig. 2 · Conceptual overview and Fig. 3 · Literature landscape</summary>
+
+![Scientific RSI Conceptual Overview and Survey Roadmap](assets/fig2_conceptual_overview.png)
+
 ![Literature Landscape of Scientific RSI](assets/fig3_landscape.png)
 
-*The numbers in Fig. 3 refer to the survey bibliography. AlphaFlow [64] appears twice because its physical and simulated branches update independently. Table 2 counts the study once, under physical feedback.*
+*Bracketed numbers in Fig. 3 correspond to the survey bibliography. AlphaFlow [64] appears twice because its physical and simulated branches update independently; Table 2 counts it once under physical feedback.*
 
 </details>
 
@@ -58,7 +58,7 @@ The survey covers **221 references**. The [study index](#coded-literature-index-
 
 The survey distinguishes the current research state S<sub>t</sub> from reusable capabilities A<sub>t</sub> and the update operator U<sub>t</sub>. A search can change the current set of candidates without changing the agent. Revising the rule that selects future capability updates changes the operator itself.
 
-**Update targets.** Each study has one primary feedback environment. A single update can affect several components, and **20 studies (22.2%)** report changes to two or more.
+**Feedback environments and update targets.** Each study is assigned one primary feedback environment, while update targets can overlap: **20 studies (22.2%)** report changes to two or more components.
 
 | Feedback environment | Studies | Share |
 | --- | :---: | :---: |
@@ -74,7 +74,7 @@ The survey distinguishes the current research state S<sub>t</sub> from reusable 
 | Agent Orchestration | 17 | 18.9% |
 | Scientific Tools | 15 | 16.7% |
 
-**Update mechanisms.** The feedback environment determines what the agent can verify and how it represents the evidence. Table 3 groups updates by whether they change model or policy parameters. A method can combine both types at different stages.
+**Update mechanisms.** The feedback environment determines what an agent can verify and how it represents evidence. For single environments, Table 3 groups updates by whether they modify model or policy parameters, and a method may combine both tiers across stages.
 
 | Feedback environment | Non-parametric updates | Parametric updates |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ Table 2 includes a study when the evidence meets all four criteria.
 
 Of the 90 coded studies, **30 (33.3%)** were published or accepted, including one non-archival workshop paper (QMatSuite). Of the **60 preprints (66.7%)**, 54 appeared in 2026.
 
-A ✓ marks a documented update. A dash (–) means the study was not coded for that target. **Orch.** denotes Agent Orchestration. **Core Eng.** denotes Core Decision Engines, including models, research algorithms, and evaluation criteria.
+A ✓ marks a documented update, while a dash (–) means the target was not coded. **Orch.** denotes Agent Orchestration, and **Core Eng.** denotes Core Decision Engines (models, research algorithms, and evaluation criteria).
 
 [Download the study index](data/scientific_rsi_90_studies.csv) with full titles, BibTeX keys, publication status, and paper links.
 
@@ -210,13 +210,13 @@ Table 5 distinguishes evidence exchange within a task from a retained update tha
 - **Joint Updating** uses computational and physical evidence together to select, revise, or accept the same component.
 - **Dependency Propagation** occurs when an update in one environment depends on a component revised in the other.
 
-TwinBridge illustrates both modes in successive stages. The two rows count as one study. Isolating the benefit of coupling requires a comparison with the relevant source or interface removed.
+TwinBridge illustrates both modes across two stages and is counted as one study. Across Tier 4, isolating the added value of coupling requires ablating the relevant feedback source or interface.
 
 ### Tier 1: Dry–wet state exchange (S<sub>t</sub> only)
 
 | Tier and mode | Study | Target and feedback sources | Evidence and scope |
 | --- | --- | --- | --- |
-| State exchange | [AMASE](https://doi.org/10.1126/sciadv.adu7426), [FINALES](https://doi.org/10.1016/j.matt.2023.07.016) | AMASE refines estimates from measurements. FINALES routes requests and results across facilities. | The investigation advances through changes to S<sub>t</sub>. The record shows no retained change to A<sub>t</sub>. |
+| State exchange | [AMASE](https://doi.org/10.1126/sciadv.adu7426), [FINALES](https://doi.org/10.1016/j.matt.2023.07.016) | AMASE refines estimates from measurements. FINALES routes requests and results across facilities. | Advances S<sub>t</sub> only, with no documented retained update to A<sub>t</sub>. |
 
 ### Tier 2: Single-side or parallel RSI
 
@@ -238,13 +238,13 @@ TwinBridge illustrates both modes in successive stages. The two rows count as on
 | --- | --- | --- | --- |
 | Joint Updating | [Self-Building Labs](https://arxiv.org/abs/2610.23826) | Twin geometry checks and physical measurements of contact and force guide revisions to a loading skill. | The skill ran on physical HPLC hardware. The contribution of each source remains to be measured. |
 | Joint Updating | [Aptamer Lab-in-the-Loop](https://arxiv.org/abs/2610.24806) | Round 2 wet assays and computational structural analysis guide changes to the tool-use and screening workflow. | The agent reused the workflow for Round 3 design and synthesis orders. A controlled ablation is needed to attribute changes in yield. |
-| Dependency Propagation | [FLIP](https://doi.org/10.1109/icra57385.2026.11696021) | A simulator calibrated against physical powder measurements generates trajectories for training the weighing policy. | Transfer runs in one direction before deployment. The policy remains frozen across five powders. |
+| Dependency Propagation | [FLIP](https://doi.org/10.1109/icra57385.2026.11696021) | A simulator calibrated against physical powder measurements generates trajectories for training the weighing policy. | One-way transfer before deployment; the policy remains frozen across five powders. |
 | Joint Updating (stage 1) | [TwinBridge](https://arxiv.org/abs/2611.06442) | Simulated geometric targets and annotated real frames train a visual predictor of events and progress. | The frozen predictor supplies dense rewards for online policy learning. |
 | Dependency Propagation (stage 2) | [TwinBridge](https://arxiv.org/abs/2611.06442) | After initialization in simulation, the policy and critics learn from physical trials, rewards from the frozen visual predictor, and human corrections. | Success reached 98% with simulation initialization and 92% without it (five tasks, last ten episodes). Policy updates leave the predictor fixed. |
 
 ## Benchmarks and Evaluation Suites
 
-Table 6 compares **22 benchmarks and evaluation studies** by the claims their protocols test. A ✓ indicates a reported evaluation property, and a dash (–) means the protocol does not document it. A check alone establishes neither a gain nor its cause.
+Table 6 compares **22 benchmarks and evaluation studies** by the properties documented in their protocols (✓: reported; –: not documented). Marks do not imply positive gains or causal attribution.
 
 - **Task** records scientific task execution. **Version** compares capability versions.
 - **Retention** retests prior capabilities. **Transfer** tests independent tasks, sources, or conditions.
@@ -310,9 +310,9 @@ DFM-Bench pairs anonymized expert review with hypothesis scores across rounds. F
 
 ## Contributing & License
 
-We welcome corrections and new studies through GitHub issues or pull requests.
+Contributions and corrections are welcome via GitHub issues or pull requests.
 
-- **New studies.** A submission needs a DOI or arXiv link, venue and year, feedback environment, update targets, and a short account of the evidence for G1–G4.
-- **Corrections.** The study name, affected field, and relevant passage from the paper help us verify the change.
+- **New studies:** please include a DOI or arXiv link, venue and year, feedback environment, update targets, and a brief note on the G1–G4 evidence.
+- **Corrections:** please specify the study name, affected field, and supporting passage from the paper.
 
-The [MIT License](LICENSE) covers this repository. The linked papers retain their respective copyrights.
+Released under the [MIT License](LICENSE). All linked papers remain under their respective copyrights.
